@@ -1,4 +1,5 @@
 import time
+from OUTILS.masque import masque
 def page153(gamestate: dict) -> int :
     res: int = -2
     
@@ -11,7 +12,7 @@ def page153(gamestate: dict) -> int :
         time.sleep(1)
         print("\nLes elfes ont peur de vous et s'enferment chez eux.")
         time.sleep(1)
-        print("\nDes gardes apparaissent et vous demandent gentillement de rentrer chez vous.")
+        print("\nDes gardes apparaissent et vous demandent gentiment de rentrer chez vous.")
         time.sleep(2)
         print("\nVous décidez ainsi de retourner dans la cité pour faire part de vos informations.")
         print("\nLe chef de la ville vous félicite car même si vous n'avez pas trouvé de nouveau lieux pour s'établir,")
@@ -34,6 +35,6 @@ def page153(gamestate: dict) -> int :
         res = 154
     else :
         res = 153
-
+    masque(gameState)
     return res
         

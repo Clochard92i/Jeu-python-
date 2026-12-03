@@ -6,8 +6,6 @@ def page60(gameState: dict) -> int:     #chemin retour
     print("\nVous êtes donc revenu sur vos pas.")
     time.sleep(1)
     print("\nDeux autres chemins s'offrent à vous :")
-    
-    gameState["inventaire"]["masque"]["durabilité"] -= 5
     print("\n1 - Forêt sombre   2 - Montagne enneigée")
     choix : str = input ("> ")
     if choix == "1":

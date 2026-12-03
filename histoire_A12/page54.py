@@ -1,5 +1,5 @@
 import time
-import OUTILS.masque import masque
+from OUTILS.masque import masque
 def page54(gameState: dict) -> int:     #vallée 2
     res: int = -2
 
@@ -7,7 +7,6 @@ def page54(gameState: dict) -> int:     #vallée 2
     time.sleep(1)
     print("\nCette carte montre l'emplacement d'une caverne qui semble sacrée pour le peuple gobelin.")
     gameState["inventaire"]["carte"] = "carte de la vallée"
-    gameState["inventaire"]["masque"]["durabilité"] -= 20
     print("\n1 - Continuer notre chemin   2 - Revenir sur nos pas")
     choix : str = input ("> ")
     if choix == "1":

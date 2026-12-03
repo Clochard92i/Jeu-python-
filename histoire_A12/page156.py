@@ -1,5 +1,7 @@
 import time
 from OUTILS.text_prog import texte_asc1
+from OUTILS.qte import qte
+from OUTILS.masque import masque
 def page156(gamestate: dict) -> int :
     res: int = -2
     time.sleep(1)
@@ -41,7 +43,7 @@ Enfin, le cinquième déclarait que le butin reposait en trois ou en cinq et que
             print("\n1 - Vivre en paix avec votre famille dans la partie cachée de la grotte    2 - Devenir l'homme le plus puissant du monde    3 - Vivre avec toute votre cité dans cette grotte")
             choix : str = input("> ")
             if choix == "1":
-                print("\nVotre famille apparait instentanément à coté de vous.")
+                print("\nVotre famille apparait instantanément à coté de vous.")
                 time.sleep(2)
                 print("\nLa statue soulève son trône et une trappe apparait dans le sol.")
                 time.sleep(2)
@@ -114,6 +116,6 @@ Enfin, le cinquième déclarait que le butin reposait en trois ou en cinq et que
                 res = -1
     else :
         res = 156
-
+    masque(gameState)
     return res
         
