@@ -1,9 +1,0 @@
-from OUTILS.masque import masque
-def page103(gameState: dict) -> int:
-    res: int = -2
-    print("Vous rester discret mais le combat semble inévitable si vous voulez les faire sortir de la grotte pour vous y installer avec les vôtres")
-    print("Vous attaquer les orcs qui peuplent le campement par surprise")
-    combat(gameState, "les orcs")
-    gameState["force"] += 5
-    masque(gameState)
-    return res
