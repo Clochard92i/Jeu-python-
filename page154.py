@@ -1,0 +1,24 @@
+import time
+def page154(gamestate: dict) -> int :
+    res: int = -2
+    
+    print("\nUne puissante elfe apparait devant vous.")
+    time.sleep(1)
+    print("\nVous devinez que c'est la gardienne du village")
+    time.sleep(1)
+    combat(gameState,"les elfes")
+    if combat(gameState, "les elfes") is True:
+        print("\nL'elfes n'a pas su vous battre, le village n'est donc plus protégé.")
+        print("\n1 - Continuer votre chemin    2 - Aller le piller")
+        choix : str = input("> ")
+        if choix == "1":
+            res= 156
+        elif choix == "2":
+            res = 155
+            
+        else :
+            res = 154
+    else:
+        res = -1
+    return res
+        
