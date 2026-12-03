@@ -2,7 +2,8 @@ from OUTILS.masque import masque
 def page101(gameState: dict) -> int:     
     res: int = -2
     print("Des orcs qui habitaient dans le camp vous remarquent et semblent s'énerver")
-    choix : str= input("Vous pouvez   1- essayer de parlementer      2- les affronter")
+    print("Vous pouvez   1- essayer de parlementer      2- les affronter")
+    choix : str= input(">")
     if choix == "1" :
         print("vous essayer de discuter avec eux mais aucun d'eux ne semblent réceptifs et ils vous attaquent")
         if combat(gameState, "les orcs") is True :
