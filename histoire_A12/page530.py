@@ -30,5 +30,4 @@ def page530(gameState: dict) -> int:     #chemin retour
         res = -1 
     else:
         res = 530
-    
     return res

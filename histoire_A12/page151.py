@@ -25,5 +25,4 @@ def page151(gamestate: dict) -> int :
         
     else :
         res = 151
-
     return res

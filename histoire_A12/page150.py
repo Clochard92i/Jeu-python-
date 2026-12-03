@@ -1,5 +1,6 @@
 import time
 from ASCII.grotte import grotte
+from OUTILS.masque import masque
 def page150(gamestate: dict) -> int :
     res: int = -2
     print(grotte)
@@ -10,9 +11,9 @@ def page150(gamestate: dict) -> int :
     choix : str = input("> ")
     if choix == "1":
         print("\nVous avez décidé de vous renseigner sur cette grotte.")
-        time.sleep(2)
+        time.sleep(1)
         print("\nLe paysage est tès bucolique avec un air très vivifiant.")
-        time.sleep(2)
+        time.sleep(1)
         res= 153
     elif choix == "2":
         res = 151
@@ -20,6 +21,6 @@ def page150(gamestate: dict) -> int :
         time.sleep(2)
     else :
         res = 150
-
+    masque(gameState)
     return res
         

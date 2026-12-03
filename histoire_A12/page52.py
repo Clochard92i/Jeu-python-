@@ -1,9 +1,8 @@
 import time
 from ASCII.gobelin import ascii_gobelin
-import OUTILS.masque import masque
+from OUTILS.masque import masque
 def page52(gameState: dict) -> int:     #vallée 2
-    res: int = -2  
-    gameState["inventaire"]["masque"]["durabilité"] -= 10
+    res: int = -2
     
     
     if gameState["inventaire"]["armure"]["id"] == "armure éclaireur":

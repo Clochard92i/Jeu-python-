@@ -1,6 +1,6 @@
 import time
 from ASCII.village import village
-import OUTILS.masque import masque
+from OUTILS.masque import masque
 def page50(gameState: dict) -> int:     #vallée 1
     res: int = -2
 

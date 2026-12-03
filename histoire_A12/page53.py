@@ -1,5 +1,5 @@
 import time
-import OUTILS.masque import masque
+from OUTILS.masque import masque
 def page53(gameState: dict) -> int:     #vallée 4
     res: int = -2
 
