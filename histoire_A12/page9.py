@@ -1,0 +1,22 @@
+import time
+from OUTILS.combat import combat
+from OUTILS.masque import masque
+
+def page9(gameState: dict) -> int:     #extérieur
+    res: int = -2
+
+    print("\nVous remarquez qu'un sac était fournit avec l'équipement.")
+    time.sleep(1)
+    print("\nCe sac contient plusieurs objet : un masque, une montre et un canif")
+    
+    gameState["inventaire"]["masque"] = {"durabilité": 200}
+    gameState["inventaire"]["montre"] = {"qualité": 1}
+    gameState["inventaire"]["arme"] = {"id": "canif", "atk" : {"nom" : "coup de canif" , "dégat" : 5}, "atkspé" : {"nom" : "coup de pied retourné", "dégat" : 5} , "atkult" : {"nom" : "canif dans l'oeil" , "dégat" : 15 , "max" : 1 }}
+    
+    print("\nAppuyez sur Entrée pour continuer...")
+    input()
+    res = 10
+    if combat(gameState,"le rat") is False :
+        res = -1
+    masque(gameState)
+    return res
